@@ -1,0 +1,6 @@
+round,target,detected,clicks_used,top1,top1_conf,top2,top3,hit_top1,hit_top3
+1,C,yes,3,K,0.6524,C,P,0,1
+2,T,yes,3,P,1.0,L,M,0,0
+3,Q,yes,3,O,0.914,Q,U,0,1
+4,N,yes,3,M,0.9556,N,X,0,1
+5,W,yes,3,W,0.3848,C,Z,1,1
